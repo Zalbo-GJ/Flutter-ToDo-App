@@ -1,31 +1,30 @@
-<div align="center">
+<a href="https://flutter-todo-app-beryl.vercel.app"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.svg">
+  <img src="docs/hero-light.svg" alt="Flutter To-Do App: A simple to-do list that keeps your tasks on the device between sessions." width="100%">
+</picture></a>
 
-# Flutter To-Do App
+<p align="center">
+  <a href="https://flutter-todo-app-beryl.vercel.app"><img src="https://img.shields.io/badge/▶_Open_live_demo-02a9f4?style=for-the-badge" alt="Open live demo"></a>
+  <a href="#-quick-start"><img src="https://img.shields.io/badge/Quick_start-30363d?style=for-the-badge" alt="Quick start"></a>
+  <br>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"> <img src="https://img.shields.io/badge/Hive-FFB300?style=flat-square&logo=hive&logoColor=black" alt="Hive">
+</p>
 
-**A simple to-do list that keeps your tasks on the device between sessions.**
+<table>
+  <tr>
+    <td width="50%" valign="top">✅&nbsp; Add a task from a dialog</td>
+    <td width="50%" valign="top">✅&nbsp; Tick a task to mark it done</td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">✅&nbsp; Swipe a task to delete it (flutter_slidable)</td>
+    <td width="50%" valign="top">✅&nbsp; Tasks saved on the device with Hive</td>
+  </tr>
+</table>
 
-<a href="https://flutter-todo-app-beryl.vercel.app"><img src="https://img.shields.io/badge/Live_demo-flutter--todo--app--beryl.vercel.app-000?style=for-the-badge&logo=vercel" alt="Live demo"></a>
+<a id="-quick-start"></a>
 
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"> <img src="https://img.shields.io/badge/Hive-FFB300?style=flat-square&logo=hive&logoColor=black" alt="Hive">
-
-</div>
-
-<br>
-
-<p align="center"><a href="https://flutter-todo-app-beryl.vercel.app"><img src="docs/screenshot.jpg" alt="To-do list with two tasks" width="320"></a></p>
-
-## About
-
-A small Flutter app for adding, completing and deleting tasks. Tasks are stored locally with Hive, so they are still there after you close the app. It runs on Android, iOS, desktop and the web.
-
-## Features
-
-- Add a task from a dialog
-- Tick a task to mark it done
-- Swipe a task to delete it (flutter_slidable)
-- Tasks saved on the device with Hive
-
-## Run it locally
+<details>
+<summary><b>🚀 Quick start</b></summary>
 
 ```bash
 git clone https://github.com/Zalbo-GJ/Flutter-ToDo-App.git
@@ -34,7 +33,10 @@ flutter pub get
 flutter run
 ```
 
-## Tech stack
+</details>
+
+<details>
+<summary><b>🧰 Tech stack</b></summary>
 
 | Layer | Tools |
 | --- | --- |
@@ -42,6 +44,6 @@ flutter run
 | Storage | Hive, hive_flutter |
 | Gestures | flutter_slidable |
 
----
+</details>
 
-<sub>Built by <a href="https://github.com/Zalbo-GJ">Zalbo</a>.</sub>
+<p align="right"><sub>Made by <a href="https://github.com/Zalbo-GJ">Zalbo</a> · more projects on my profile</sub></p>
