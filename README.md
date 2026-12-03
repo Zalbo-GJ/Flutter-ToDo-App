@@ -1,7 +1,7 @@
-<a href="https://flutter-todo-app-beryl.vercel.app"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/hero-dark.svg">
   <img src="docs/hero-light.svg" alt="Flutter To-Do App: A simple to-do list that keeps your tasks on the device between sessions." width="100%">
-</picture></a>
+</picture>
 
 <p align="center">
   <a href="https://flutter-todo-app-beryl.vercel.app"><img src="https://img.shields.io/badge/▶_Open_live_demo-02a9f4?style=for-the-badge" alt="Open live demo"></a>
@@ -18,6 +18,15 @@
   <tr>
     <td width="50%" valign="top">✅&nbsp; Swipe a task to delete it (flutter_slidable)</td>
     <td width="50%" valign="top">✅&nbsp; Tasks saved on the device with Hive</td>
+  </tr>
+</table>
+
+<h3 align="center">📸 Screens</h3>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/01-tasks.jpg"><img src="docs/screens/01-tasks.jpg" alt="Tasks: Saved to the device with Hive" width="260"></a><br><b>Tasks</b><br><sub>Saved to the device with Hive</sub></td>
+    <td width="50%" align="center" valign="top"><a href="docs/screens/02-new-task.jpg"><img src="docs/screens/02-new-task.jpg" alt="New task: Quick add dialog" width="260"></a><br><b>New task</b><br><sub>Quick add dialog</sub></td>
   </tr>
 </table>
 
